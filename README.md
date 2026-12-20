@@ -31,7 +31,9 @@ python -m venv .venv
 pip install -r requirements.txt
 
  Option A: Generate CSV and display 7 Matplotlib charts
+ 
 python fitness_health.py
 
  Option B: Launch interactive dashboard prototype
+ 
 streamlit run app.py
