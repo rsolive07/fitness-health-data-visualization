@@ -1,4 +1,4 @@
-# fitness-health-data-visualization
+# Fitness-Health-Data-Visualization
 Fitness and Health Data Visualization
 A Python data analysis and visualization prototype built for the B.Tech (CSE - Cyber Security) academic project at Geethanjali College of Engineering and Technology (2026-2027).
 
@@ -30,8 +30,8 @@ python -m venv .venv
 
 pip install -r requirements.txt
 
-# Option A: Generate CSV and display 7 Matplotlib charts
+ Option A: Generate CSV and display 7 Matplotlib charts
 python fitness_health.py
 
-# Option B: Launch interactive dashboard prototype
+ Option B: Launch interactive dashboard prototype
 streamlit run app.py
